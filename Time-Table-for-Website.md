@@ -1,5 +1,7 @@
-1. TBC 
-2. TBC
-...
-...
-...
+1. Create website repository. (1 day)
+2. Design initial layout. (2 days)
+3. Code basic elements (3 days)
+4. Complete layout. (3 days)
+5. Review design & layout. (2 days)
+6. Correct elements from review. (2 days)
+7. Add more features (- days)
